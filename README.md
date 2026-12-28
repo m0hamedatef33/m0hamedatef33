@@ -23,7 +23,7 @@
 ### About Me
 
 - Fourth-year **Electronics & Communications Engineering** student based in **Banha, Egypt**
-- **R&D Engineer at ElAraby Group**, focused on **Machine Learning, Data Science, EDA, and practical software applications**
+- **R&D Engineer at ElAraby Group** · focused on **Machine Learning & Data Science** — end-to-end pipelines, CV benchmarking, fairness auditing, and practical software applications
 - Completed **120 hrs** of intensive Data Science training at **NTI (MCIT)**, **Huawei ICT Academy `HCIA-AI V4.0`** (`884/1000` mock exam), and **MCIT × Microsoft AI Literacy**
 - Currently focused on taking ML projects beyond notebooks into **end-to-end pipelines, reproducible experiments, APIs, and live demos**
 
@@ -46,11 +46,14 @@
 ![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=flat-square&logo=css3&logoColor=38bdf8)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=facc15)
 ![Git](https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=f97316)
+![FastAPI](https://img.shields.io/badge/FastAPI-0f172a?style=flat-square&logo=fastapi&logoColor=34d399)
+![Docker](https://img.shields.io/badge/Docker-0f172a?style=flat-square&logo=docker&logoColor=38bdf8)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0f172a?style=flat-square&logo=githubactions&logoColor=818cf8)
 ![VS Code](https://img.shields.io/badge/VS_Code-0f172a?style=flat-square&logo=visualstudiocode&logoColor=38bdf8)
 
 **Expanding Into**
 
-`FastAPI` · `Docker` · `Streamlit / Gradio` · `PyTorch` · `Model Deployment & CI/CD`
+`PyTorch` · `XGBoost / LightGBM` · `SHAP` · `MLflow` · `Streamlit / Gradio`
 
 ---
 
@@ -58,8 +61,9 @@
 
 | Project | Domain | Highlights | Links |
 |---|---|---|---|
+| **Adult Income ML Pipeline** ⭐ | End-to-End ML & MLOps | 5-fold CV (4 models), `HistGradientBoosting` (**ROC-AUC `0.9260`**, **PR-AUC `0.8208`**, **F1 `0.7256`**), calibration, fairness audit, CLI, FastAPI, Docker & CI | [Repo](https://github.com/m0hamedatef33/adult-income-ml-pipeline) |
 | **Classical Ciphers Lab** | Software & InfoSec (PWA) | Offline-capable interactive web app implementing 9 classical ciphers with visual explanations & dark UI | [Live App](https://m0hamedatef33.github.io/ciphers/) · [Repo](https://github.com/m0hamedatef33/ciphers) |
-| **Adult Census Income** | Classification & EDA | Preprocessing pipeline (`ColumnTransformer` + scaling + encoding) & balanced Logistic Regression baseline | [Notebook](https://github.com/m0hamedatef33/Mohamedatef/tree/main/projects/adult-census-income) |
+| **Adult Census Income** | Classification & EDA | Executed notebook: `ColumnTransformer` + balanced Logistic Regression baseline (**Acc `0.8045`**, **ROC-AUC `0.9022`**) | [Notebook](https://github.com/m0hamedatef33/Mohamedatef/tree/main/projects/adult-census-income) |
 | **Advertising Sales Prediction** | Regression | Feature encoding, outlier filtering, standardization, Linear Regression, MSE/R² & `joblib` model export | [Notebook](https://github.com/m0hamedatef33/Mohamedatef/tree/main/projects/advertising-sales-prediction) |
 | **Black Friday EDA** | Exploratory Data Analysis | Demographic patterns, product categories & missing-value analysis on 233,599 records | [Notebook](https://github.com/m0hamedatef33/Mohamedatef/tree/main/projects/black-friday-eda) |
 | **Polynomial Regression** | Supervised Learning | Linear vs degree-4 Polynomial Regression fit comparison & visualization on Position Salaries | [Notebook](https://github.com/m0hamedatef33/Mohamedatef/tree/main/projects/polynomial-regression) |
